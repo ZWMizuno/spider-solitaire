@@ -1,0 +1,70 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/table.png" id="2_bg"]
+[ext_resource type="PackedScene" path="res://scenes/top_bar.tscn" id="3_top"]
+[ext_resource type="PackedScene" path="res://scenes/column_view.tscn" id="4_col"]
+[ext_resource type="PackedScene" path="res://scenes/game_log.tscn" id="7_log"]
+[ext_resource type="Script" path="res://scripts/shop_row.gd" id="8_shop"]
+
+[node name="Main" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="BG" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Margin" type="MarginContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="Root" type="VBoxContainer" parent="Margin"]
+theme_override_constants/separation = 10
+
+[node name="TopBar" parent="Margin/Root" instance=ExtResource("3_top")]
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/Root"]
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Slots" type="HBoxContainer" parent="Margin/Root/Scroll"]
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Slot0" parent="Margin/Root/Scroll/Slots" instance=ExtResource("4_col")]
+
+[node name="Slot1" parent="Margin/Root/Scroll/Slots" instance=ExtResource("4_col")]
+
+[node name="Slot2" parent="Margin/Root/Scroll/Slots" instance=ExtResource("4_col")]
+
+[node name="Slot3" parent="Margin/Root/Scroll/Slots" instance=ExtResource("4_col")]
+
+[node name="Slot4" parent="Margin/Root/Scroll/Slots" instance=ExtResource("4_col")]
+
+[node name="Slot5" parent="Margin/Root/Scroll/Slots" instance=ExtResource("4_col")]
+
+[node name="Slot6" parent="Margin/Root/Scroll/Slots" instance=ExtResource("4_col")]
+
+[node name="Slot7" parent="Margin/Root/Scroll/Slots" instance=ExtResource("4_col")]
+
+[node name="ShopRow" type="HBoxContainer" parent="Margin/Root"]
+theme_override_constants/separation = 12
+script = ExtResource("8_shop")
+
+[node name="Log" parent="Margin/Root" instance=ExtResource("7_log")]

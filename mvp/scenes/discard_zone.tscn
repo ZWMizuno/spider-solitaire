@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://c5stiwwt42gm0"]
+
+[ext_resource type="Script" path="res://scripts/discard_zone.gd" id="1_dz"]
+[ext_resource type="Texture2D" uid="uid://brrjx08lffmfp" path="res://assets/ui/trash.png" id="2_trash"]
+
+[node name="DiscardZone" type="PanelContainer" unique_id=328347392]
+custom_minimum_size = Vector2(116, 106)
+script = ExtResource("1_dz")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=176191822]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="VBox" unique_id=501602555]
+custom_minimum_size = Vector2(34, 34)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+texture = ExtResource("2_trash")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="VBox" unique_id=1511805482]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.5, 0.5, 1)
+theme_override_font_sizes/font_size = 12
+text = "拖到这里删除"
+horizontal_alignment = 1

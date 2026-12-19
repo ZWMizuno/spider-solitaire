@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/stat_chip.gd" id="1_chip"]
+
+[node name="StatChip" type="HBoxContainer"]
+theme_override_constants/separation = 6
+script = ExtResource("1_chip")
+
+[node name="Icon" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(24, 24)
+size_flags_vertical = 4
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Value" type="Label" parent="."]
+theme_override_font_sizes/font_size = 19
+text = "-"
+vertical_alignment = 1

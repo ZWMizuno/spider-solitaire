@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "style": "dark slate + gold trim + family accent",
+  "families": {
+	"spade": {
+	  "cn": "守序",
+	  "rgb": [
+		86,
+		140,
+		210
+	  ]
+	},
+	"heart": {
+	  "cn": "狂战",
+	  "rgb": [
+		200,
+		78,
+		78
+	  ]
+	},
+	"club": {
+	  "cn": "召唤",
+	  "rgb": [
+		62,
+		165,
+		122
+	  ]
+	},
+	"diamond": {
+	  "cn": "诡术",
+	  "rgb": [
+		150,
+		106,
+		214
+	  ]
+	}
+  },
+  "paths": {
+	"cards": {
+	  "spade_A": "cards/spade_A.png",
+	  "spade_2": "cards/spade_2.png",
+	  "spade_3": "cards/spade_3.png",
+	  "spade_4": "cards/spade_4.png",
+	  "spade_5": "cards/spade_5.png",
+	  "spade_6": "cards/spade_6.png",
+	  "spade_7": "cards/spade_7.png",
+	  "spade_8": "cards/spade_8.png",
+	  "spade_9": "cards/spade_9.png",
+	  "spade_10": "cards/spade_10.png",
+	  "spade_J": "cards/spade_J.png",
+	  "spade_Q": "cards/spade_Q.png",
+	  "spade_K": "cards/spade_K.png",
+	  "heart_A": "cards/heart_A.png",
+	  "heart_2": "cards/heart_2.png",
+	  "heart_3": "cards/heart_3.png",
+	  "heart_4": "cards/heart_4.png",
+	  "heart_5": "cards/heart_5.png",
+	  "heart_6": "cards/heart_6.png",
+	  "heart_7": "cards/heart_7.png",
+	  "heart_8": "cards/heart_8.png",
+	  "heart_9": "cards/heart_9.png",
+	  "heart_10": "cards/heart_10.png",
+	  "heart_J": "cards/heart_J.png",
+	  "heart_Q": "cards/heart_Q.png",
+	  "heart_K": "cards/heart_K.png",
+	  "club_A": "cards/club_A.png",
+	  "club_2": "cards/club_2.png",
+	  "club_3": "cards/club_3.png",
+	  "club_4": "cards/club_4.png",
+	  "club_5": "cards/club_5.png",
+	  "club_6": "cards/club_6.png",
+	  "club_7": "cards/club_7.png",
+	  "club_8": "cards/club_8.png",
+	  "club_9": "cards/club_9.png",
+	  "club_10": "cards/club_10.png",
+	  "club_J": "cards/club_J.png",
+	  "club_Q": "cards/club_Q.png",
+	  "club_K": "cards/club_K.png",
+	  "diamond_A": "cards/diamond_A.png",
+	  "diamond_2": "cards/diamond_2.png",
+	  "diamond_3": "cards/diamond_3.png",
+	  "diamond_4": "cards/diamond_4.png",
+	  "diamond_5": "cards/diamond_5.png",
+	  "diamond_6": "cards/diamond_6.png",
+	  "diamond_7": "cards/diamond_7.png",
+	  "diamond_8": "cards/diamond_8.png",
+	  "diamond_9": "cards/diamond_9.png",
+	  "diamond_10": "cards/diamond_10.png",
+	  "diamond_J": "cards/diamond_J.png",
+	  "diamond_Q": "cards/diamond_Q.png",
+	  "diamond_K": "cards/diamond_K.png",
+	  "back": "cards/back.png"
+	},
+	"characters": {
+	  "spade_J": "characters/spade_J.png",
+	  "spade_Q": "characters/spade_Q.png",
+	  "spade_K": "characters/spade_K.png",
+	  "heart_J": "characters/heart_J.png",
+	  "heart_Q": "characters/heart_Q.png",
+	  "heart_K": "characters/heart_K.png",
+	  "club_J": "characters/club_J.png",
+	  "club_Q": "characters/club_Q.png",
+	  "club_K": "characters/club_K.png",
+	  "diamond_J": "characters/diamond_J.png",
+	  "diamond_Q": "characters/diamond_Q.png",
+	  "diamond_K": "characters/diamond_K.png"
+	},
+	"badges": {
+	  "spade": "badges/spade.png",
+	  "heart": "badges/heart.png",
+	  "club": "badges/club.png",
+	  "diamond": "badges/diamond.png"
+	},
+	"ui": {
+	  "coin": "ui/coin.png",
+	  "morale": "ui/morale.png",
+	  "enemy": "ui/enemy.png",
+	  "deck": "ui/deck.png",
+	  "ascend": "ui/ascend.png",
+	  "bond": "ui/bond.png",
+	  "trash": "ui/trash.png"
+	},
+	"backgrounds": {
+	  "table": "backgrounds/table.png"
+	}
+  },
+  "card_size": [
+	320,
+	448
+  ],
+  "crest_size": [
+	512,
+	512
+  ],
+  "badge_size": [
+	256,
+	256
+  ],
+  "icon_size": [
+	128,
+	128
+  ],
+  "background_size": [
+	1920,
+	1080
+  ]
+}

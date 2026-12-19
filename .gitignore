@@ -1,0 +1,9 @@
+# Godot 4 本地导入缓存
+mvp/.godot/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本机权限修复脚本（非项目内容，含本地路径）
+_acl-recovery/
